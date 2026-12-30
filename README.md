@@ -25,6 +25,9 @@ The [schematic source](kicad/playboyzinho.kicad_sch) is available in `kicad/`.
 
 The [PCB source](kicad/playboyzinho.kicad_pcb) is available in `kicad/`.
 
+To check the **Start + Select** menu shortcut, find `SW3` (Start, GPIO41) and `SW4` (Select, GPIO39) on the [board layout](https://ecadforge.app/?url=https%3A%2F%2Fgithub.com%2Fnayetdet%2Fplayboyzinho%2Fblob%2Fmain%2Fkicad%2Fplayboyzinho.kicad_pcb&view=pcb).
+Both buttons pull their input low when pressed, as configured in [Retro-Go’s gamepad map](firmware/retro-go/playboyzinho/config.h).
+
 ## Getting started
 
 1. [Build and install](#build-and-install) the firmware on the console.
